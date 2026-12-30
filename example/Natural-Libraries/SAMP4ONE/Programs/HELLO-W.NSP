@@ -1,0 +1,10 @@
+* >Natural Source Header 000000
+* :Mode S
+* :CP
+* :LineIncrement 10
+* <Natural Source Header
+/** Program HELLO-W
+/**
+/** :author sag
+WRITE 'Hello World'
+END
