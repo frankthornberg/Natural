@@ -6,5 +6,5 @@
 /** Program HELLO-W
 /**
 /** :author sag
-WRITE 'Hello World'
+WRITE 'Hello World again'
 END
